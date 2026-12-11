@@ -1,0 +1,14 @@
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/MiniOrderCalculator/obj/Debug/net10.0/MiniOrderCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/MiniOrderCalculator/obj/Debug/net10.0/MiniOrderCalculator.AssemblyInfoInputs.cache
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/MiniOrderCalculator/obj/Debug/net10.0/MiniOrderCalculator.AssemblyInfo.cs
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/MiniOrderCalculator/obj/Debug/net10.0/MiniOrderCalculator.csproj.CoreCompileInputs.cache
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/MiniOrderCalculator/bin/Debug/net10.0/MiniOrderCalculator
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/MiniOrderCalculator/bin/Debug/net10.0/MiniOrderCalculator.deps.json
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/MiniOrderCalculator/bin/Debug/net10.0/MiniOrderCalculator.runtimeconfig.json
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/MiniOrderCalculator/bin/Debug/net10.0/MiniOrderCalculator.dll
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/MiniOrderCalculator/bin/Debug/net10.0/MiniOrderCalculator.pdb
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/MiniOrderCalculator/obj/Debug/net10.0/MiniOrderCalculator.dll
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/MiniOrderCalculator/obj/Debug/net10.0/refint/MiniOrderCalculator.dll
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/MiniOrderCalculator/obj/Debug/net10.0/MiniOrderCalculator.pdb
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/MiniOrderCalculator/obj/Debug/net10.0/MiniOrderCalculator.genruntimeconfig.cache
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/MiniOrderCalculator/obj/Debug/net10.0/ref/MiniOrderCalculator.dll
