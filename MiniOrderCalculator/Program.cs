@@ -1,7 +1,16 @@
 ﻿// See https://aka.ms/new-console-template for more information
+using MiniOrderCalculator;
 using Shop.Services;
 
-// const decimal price = 12.5m;
+//// for Car object
+// int lastId = 1;
+// List<Car> cars = [];
+// Car car1 = new Car();
+// car1.SetId(1);
+// car1.SetModel("BMW");
+// car1.SetSpeed(100);
+
+const decimal price = 12.5m;
 decimal userBalance = 10000.0m;
 
 // OrderService

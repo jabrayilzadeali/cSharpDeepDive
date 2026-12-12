@@ -1,0 +1,15 @@
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/bin/Debug/net10.0/BankingApp
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/bin/Debug/net10.0/BankingApp.deps.json
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/bin/Debug/net10.0/BankingApp.runtimeconfig.json
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/bin/Debug/net10.0/BankingApp.dll
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/bin/Debug/net10.0/BankingApp.pdb
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/obj/Debug/net10.0/BankingApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/obj/Debug/net10.0/BankingApp.AssemblyInfoInputs.cache
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/obj/Debug/net10.0/BankingApp.AssemblyInfo.cs
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/obj/Debug/net10.0/BankingApp.csproj.CoreCompileInputs.cache
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/obj/Debug/net10.0/BankingApp.sourcelink.json
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/obj/Debug/net10.0/BankingApp.dll
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/obj/Debug/net10.0/refint/BankingApp.dll
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/obj/Debug/net10.0/BankingApp.pdb
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/obj/Debug/net10.0/BankingApp.genruntimeconfig.cache
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/BankingApp/obj/Debug/net10.0/ref/BankingApp.dll
