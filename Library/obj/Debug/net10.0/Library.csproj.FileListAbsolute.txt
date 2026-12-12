@@ -1,0 +1,15 @@
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/bin/Debug/net10.0/Library
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/bin/Debug/net10.0/Library.deps.json
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/bin/Debug/net10.0/Library.runtimeconfig.json
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/bin/Debug/net10.0/Library.dll
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/bin/Debug/net10.0/Library.pdb
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/obj/Debug/net10.0/Library.GeneratedMSBuildEditorConfig.editorconfig
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/obj/Debug/net10.0/Library.AssemblyInfoInputs.cache
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/obj/Debug/net10.0/Library.AssemblyInfo.cs
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/obj/Debug/net10.0/Library.csproj.CoreCompileInputs.cache
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/obj/Debug/net10.0/Library.sourcelink.json
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/obj/Debug/net10.0/Library.dll
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/obj/Debug/net10.0/refint/Library.dll
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/obj/Debug/net10.0/Library.pdb
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/obj/Debug/net10.0/Library.genruntimeconfig.cache
+/home/d0w4aj/superlab/workspace/c#/cSharpDeepDive/Library/obj/Debug/net10.0/ref/Library.dll
